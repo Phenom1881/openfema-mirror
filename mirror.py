@@ -149,13 +149,63 @@ def size_text(n):
     return f"{n / 1e9:.1f} GB" if n >= 1e9 else f"{n / 1e6:.1f} MB" if n >= 1e5 else f"{max(1, round(n / 1e3))} KB"
 
 
+# ---------------------------------------------------------------------- keys
+
+def secret(name):
+    """A value from the repository's Actions secrets, without any space or line break caught in the paste."""
+    return "".join(os.environ.get(name, "").split())
+
+
+def r2_secret_key():
+    """The secret access key: 64 characters, each 0-9 or a-f.
+
+    Every Cloudflare token also has a "token value", which is easy to save by mistake. The secret
+    key is the SHA-256 of that value, so either one works here.
+    """
+    saved = secret("R2_SECRET_ACCESS_KEY")
+    if re.fullmatch("[0-9a-f]{64}", saved):
+        return saved
+    say("R2_SECRET_ACCESS_KEY does not look like a secret access key, so it is being used as a token value.")
+    return hashlib.sha256(saved.encode()).hexdigest()
+
+
+def check_keys():
+    """Try the keys before the work starts, so that a wrong one is named within seconds."""
+    if r2():
+        used = sum(stored().values())
+        say(f"Cloudflare accepted the keys. Storage in use: {size_text(used) if used else 'none'}.")
+    if secret("IA_ACCESS_KEY") and secret("IA_SECRET_KEY"):
+        import internetarchive
+        try:
+            internetarchive.get_user_info(secret("IA_ACCESS_KEY"), secret("IA_SECRET_KEY"))
+            say("The Internet Archive accepted the keys.")
+        except internetarchive.exceptions.AuthenticationError:
+            say("::warning::The Internet Archive does not accept IA_ACCESS_KEY and IA_SECRET_KEY. Copy both again from "
+                "archive.org/account/s3.php. Until then the mirror runs without dated copies.")
+        except Exception as e:    # it is often busy, which says nothing about the keys
+            say(f"The Internet Archive could not check the keys just now ({type(e).__name__}).")
+
+
+def refusal(e):
+    """An error from Cloudflare, with what to do about it."""
+    code = (re.findall(r"\((\w+)\) when calling", str(e)) or [type(e).__name__])[0]
+    renew = "Create a new API token there and save both of its keys again (step 1.5 in README.md)."
+    advice = {
+        "SignatureDoesNotMatch": f"R2_SECRET_ACCESS_KEY does not belong with R2_ACCESS_KEY_ID. {renew}",
+        "Unauthorized": f"It does not recognize R2_ACCESS_KEY_ID. {renew}",
+        "AccessDenied": f"The token needs Object Read & Write on the bucket {bucket()}. {renew}",
+        "NoSuchBucket": f"That account has no bucket named {bucket()}. Check the bucket's name and R2_ACCOUNT_ID.",
+    }
+    return f"Cloudflare refused the request ({code}). {advice.get(code, str(e)[:300])}"
+
+
 # ------------------------------------------------------------- Cloudflare R2
 
 @functools.lru_cache(None)
 def r2():
     """The storage client, or None in a practice run without keys."""
     names = ["R2_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET"]
-    absent = [n for n in names if not os.environ.get(n)]
+    absent = [n for n in names if not secret(n)]
     if absent and PRACTICE:
         return None
     if absent:
@@ -164,8 +214,8 @@ def r2():
     from botocore.config import Config
     return boto3.client(
         "s3", region_name="auto",
-        endpoint_url=f"https://{os.environ['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com",
-        aws_access_key_id=os.environ["R2_ACCESS_KEY_ID"], aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"],
+        endpoint_url=f"https://{secret('R2_ACCOUNT_ID')}.r2.cloudflarestorage.com",
+        aws_access_key_id=secret("R2_ACCESS_KEY_ID"), aws_secret_access_key=r2_secret_key(),
         config=Config(retries={"max_attempts": 8, "mode": "standard"}, request_checksum_calculation="when_required",
                       response_checksum_validation="when_required"))
 
@@ -238,7 +288,7 @@ archive_is_down = False
 
 
 def archive_ready():
-    return bool(os.environ.get("IA_ACCESS_KEY") and os.environ.get("IA_SECRET_KEY")) and not PRACTICE
+    return bool(secret("IA_ACCESS_KEY") and secret("IA_SECRET_KEY")) and not PRACTICE
 
 
 def archive_item(day):
@@ -267,7 +317,7 @@ def archive_upload(path, item, name, tries):
                         "it was copied. This is an unofficial copy. " + NOTICE + " " + PRIVACY),
     }
     session = internetarchive.get_session(
-        config={"s3": {"access": os.environ["IA_ACCESS_KEY"], "secret": os.environ["IA_SECRET_KEY"]}})
+        config={"s3": {"access": secret("IA_ACCESS_KEY"), "secret": secret("IA_SECRET_KEY")}})
     try:
         # When the Archive is busy it answers "slow down". Wait a minute and ask again.
         session.get_item(item).upload_file(path, key=name, metadata=about, queue_derive=False, verify=True,
@@ -961,6 +1011,8 @@ def write_changes(changes):
 # ---------------------------------------------------------------------- main
 
 def main(args):
+    from boto3.exceptions import Boto3Error
+    from botocore.exceptions import BotoCoreError, ClientError
     jobs = {"monthly": collect_monthly, "risk-index": collect_risk_index, "ipaws": collect_ipaws,
             "households": lambda: collect_by_state(HOUSEHOLDS, STATES),
             **{g: functools.partial(collect_by_state, POLICIES, states) for g, states in POLICY_GROUPS.items()}}
@@ -970,11 +1022,13 @@ def main(args):
         work = jobs[args[1]]
     else:
         sys.exit(__doc__)
-    r2()
     try:
+        check_keys()
         work()
     except Stop as e:
         say(f"::warning::{e}. What was finished is saved, and the next run carries on from here.")
+    except (Boto3Error, BotoCoreError, ClientError) as e:
+        sys.exit("::error::" + refusal(e))
     finally:
         shutil.rmtree(WORK, ignore_errors=True)
 

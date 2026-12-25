@@ -28,7 +28,7 @@ Use the account that runs disasterdata.io.
 2. Create a bucket named `openfema-mirror`.
 3. Open the bucket, then **Settings > Custom Domains > Add**. Enter `mirror.disasterdata.io` and connect it.
 4. Back on the R2 Overview page, copy the **Account ID** shown under Account Details.
-5. Next to **API Tokens**, choose **Manage > Create Account API token**. Pick **Object Read & Write**, limit it to the `openfema-mirror` bucket, and create it. Copy the **Access Key ID** and **Secret Access Key** right away. The secret is shown only once.
+5. Next to **API Tokens**, choose **Manage > Create Account API token**. Pick **Object Read & Write**, limit it to the `openfema-mirror` bucket, and create it. Copy the **Access Key ID** and **Secret Access Key** right away. The secret is shown only once. Both must come from the same token.
 6. Go to **Manage Account > Billing > Billable Usage** and create a budget alert for $1. The script also refuses to store more than 9 GB.
 
 ### 2. Dated Copies at the Internet Archive
@@ -57,7 +57,7 @@ In this repository, go to **Settings > Secrets and variables > Actions** and add
 
 Go to **Actions > Mirror FEMA Data > Run workflow**.
 
-1. Choose **Monthly set** and tick **Practice run**. This downloads and checks everything but saves nothing, and works even before the secrets are added. Allow half an hour.
+1. Choose **Monthly set** and tick **Practice run**. This downloads and checks everything but saves nothing, and works even before the secrets are added. If they are in, it tries them first and names any that are wrong within a minute. Allow half an hour for the rest.
 2. Run **Monthly set** again without the tick. STATUS.md appears when it finishes.
 3. Run **Large datasets**. FEMA's server is slow, so this takes several hours. Nothing needs to stay open. If STATUS.md then says a dataset is only partly copied, run it again. It carries on from where it stopped.
 
