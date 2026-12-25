@@ -1,0 +1,161 @@
+# Runs mirror.py, which keeps an independent copy of FEMA's open data.
+#
+#   Every month        all datasets except the three largest, and the National Risk Index
+#   Every three months the three largest: flood policies, household registrations, alerts
+#
+# Each set is scheduled twice, three days apart. The second run ends within
+# minutes, unless FEMA was down for the first one and there is work left to do.
+#
+# Copyright (c) 2026 DisasterData.IO. All rights reserved.
+name: Mirror FEMA Data
+
+on:
+  schedule:
+    - cron: '23 7 3,6 * *'
+    - cron: '41 8 10,13 1,4,7,10 *'
+  workflow_dispatch:
+    inputs:
+      what:
+        description: What to copy
+        type: choice
+        options:
+          - Monthly set
+          - Large datasets
+          - Everything
+      practice:
+        description: 'Practice run: download and check everything, save nothing'
+        type: boolean
+        default: false
+      accept:
+        description: Accept a smaller version of these datasets (names, separated by commas)
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+
+env:
+  R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  R2_BUCKET: openfema-mirror
+  MIRROR_URL: https://mirror.disasterdata.io
+  IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+  IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+  PRACTICE: ${{ inputs.practice }}
+  ACCEPT: ${{ inputs.accept }}
+  PACKAGES: boto3==1.45.8 duckdb==2.0.1 internetarchive==5.13.0 pyarrow==27.0.0 requests==2.34.2 zstandard==0.26.0
+
+jobs:
+  monthly:
+    name: Monthly set
+    if: >-
+      github.event.schedule == '23 7 3,6 * *'
+      || inputs.what == 'Monthly set'
+      || inputs.what == 'Everything'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install dependencies
+        run: pip install --quiet $PACKAGES
+      - name: Copy the datasets
+        run: python -u mirror.py collect monthly
+      - name: Copy the National Risk Index
+        if: ${{ !cancelled() }}
+        run: python -u mirror.py collect risk-index
+
+  large:
+    name: Large datasets
+    if: >-
+      github.event.schedule == '41 8 10,13 1,4,7,10 *'
+      || inputs.what == 'Large datasets'
+      || inputs.what == 'Everything'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 2   # more at once would only slow FEMA's server down
+      matrix:
+        part: [ipaws, households, policies-1, policies-2, policies-3]
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install dependencies
+        run: pip install --quiet $PACKAGES
+      - name: Copy ${{ matrix.part }}
+        run: python -u mirror.py collect ${{ matrix.part }}
+
+  # Runs even when a job above failed, so the status page always tells the truth.
+  report:
+    name: Report
+    needs: [monthly, large]
+    if: ${{ !cancelled() && !inputs.practice }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install dependencies
+        run: pip install --quiet $PACKAGES
+      - name: Write the status page, change log and alerts
+        run: python -u mirror.py report
+      # GitHub switches off schedules in a public repo after 60 days without
+      # activity. This commit is that activity, as well as a dated public record.
+      - name: Save the status page and change log
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add STATUS.md manifest.json
+          if [ -f CHANGES.md ]; then git add CHANGES.md; fi
+          git diff --staged --quiet || git commit -m "Mirror status $(date -u '+%Y-%m-%d')"
+          git pull --rebase
+          git push
+      - name: Raise an alert
+        if: ${{ !cancelled() && hashFiles('alert.md') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "FEMA data alert $(date -u '+%Y-%m-%d')" --body-file alert.md
+
+  # GitHub emails about a failed scheduled run go only to whoever last edited the
+  # schedule. An issue reaches everyone who watches this repository.
+  failed:
+    name: Report a failed run
+    needs: [monthly, large, report]
+    if: ${{ failure() && !inputs.practice }}
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_PAGE: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          {
+            echo "Part of this run could not finish: $RUN_PAGE"
+            echo
+            echo "Everything already saved is untouched. Open the failed step and read its last line to see why. README.md lists the usual causes."
+          } > failed.md
+          gh issue create --title "Mirror run failed $(date -u '+%Y-%m-%d')" --body-file failed.md
