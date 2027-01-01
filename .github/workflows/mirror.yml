@@ -22,6 +22,7 @@ on:
           - Monthly set
           - Large datasets
           - Everything
+          - Internet Archive only
       practice:
         description: 'Practice run: download and check everything, save nothing'
         type: boolean
@@ -100,6 +101,8 @@ jobs:
         run: python -u mirror.py collect ${{ matrix.part }}
 
   # Runs even when a job above failed, so the status page always tells the truth.
+  # It also uploads any dated copy the Internet Archive has missed, which is all
+  # there is to do for "Internet Archive only": the two jobs above are skipped.
   report:
     name: Report
     needs: [monthly, large]
@@ -136,6 +139,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue create --title "FEMA data alert $(date -u '+%Y-%m-%d')" --body-file alert.md
+      - name: Raise an alert about the Internet Archive
+        if: ${{ !cancelled() && hashFiles('archive-alert.md') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "The Internet Archive is not taking files $(date -u '+%Y-%m-%d')" --body-file archive-alert.md
 
   # GitHub emails about a failed scheduled run go only to whoever last edited the
   # schedule. An issue reaches everyone who watches this repository.
