@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 03:12 UTC",
+ "updated": "2027-01-01 01:54 UTC",
  "notice": "This product uses the Federal Emergency Management Agency's OpenFEMA API, but is not endorsed by FEMA. The Federal Government or FEMA cannot vouch for the data or analyses derived from these data after the data have been retrieved from the Agency's website(s).",
  "privacy": "Some datasets describe individual households or policies with identifying details removed. FEMA's terms do not allow using them to identify anyone, or to decide a person's rights or eligibility for benefits.",
  "files": [
@@ -13,10 +13,10 @@
    "bytes": 59043,
    "sha256": "eb4c8c6197087e9eb413095ef36aa4769571e848f58eb8422113116cb5ae3507",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T15:05:31",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T15:08:08",
    "source": "https://www.fema.gov/api/open/v1/DeclarationDenials.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/DeclarationDenials_v1_2026-12-25.parquet"
   },
   {
    "key": "DisasterDeclarationsSummaries_v2",
@@ -24,14 +24,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/DisasterDeclarationsSummaries_v2.parquet",
-   "rows": 70707,
-   "bytes": 3435074,
-   "sha256": "1277603f3d15f53f30ab966eba98a986cf5b968021467b92f0f21b61f1e577f1",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T19:05:28",
+   "rows": 70708,
+   "bytes": 3435012,
+   "sha256": "316ef1e97cdb10068e529e39cbacb5729d3dd38d635bbcc6b5033d431a558751",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T23:46:26",
    "source": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/DisasterDeclarationsSummaries_v2_2027-01-01.parquet"
   },
   {
    "key": "EmergencyManagementPerformanceGrants_v2",
@@ -43,10 +43,10 @@
    "bytes": 601531,
    "sha256": "7d327e6c0403753ecfe7711e67791a9310e58e29849feb5ee3e00cb1e5e5e49e",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-05-01T19:00:13",
    "source": "https://www.fema.gov/api/open/v2/EmergencyManagementPerformanceGrants.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/EmergencyManagementPerformanceGrants_v2_2026-12-25.parquet"
   },
   {
    "key": "FemaRegions_v2",
@@ -58,10 +58,10 @@
    "bytes": 761018,
    "sha256": "3e374994e81c5dc469da4f60844d39665b169e8e69ca9618e41c55e0573cbf7c",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "",
    "source": "https://www.fema.gov/api/open/v2/FemaRegions.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/FemaRegions_v2_2026-12-25.parquet"
   },
   {
    "key": "FemaWebDeclarationAreas_v1",
@@ -69,14 +69,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/FemaWebDeclarationAreas_v1.parquet",
-   "rows": 488390,
-   "bytes": 23360488,
-   "sha256": "7ae65796727003658c383e18674fc2f6f6a5e3ddb57a2339b730893228dd1f93",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T19:05:54",
+   "rows": 488392,
+   "bytes": 23361223,
+   "sha256": "a863f154835d46a7d57a245f41b48d8aea591fd8143e6ef38d6fd0268f206b44",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T23:46:55",
    "source": "https://www.fema.gov/api/open/v1/FemaWebDeclarationAreas.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/FemaWebDeclarationAreas_v1_2027-01-01.parquet"
   },
   {
    "key": "FemaWebDisasterDeclarations_v1",
@@ -84,14 +84,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/FemaWebDisasterDeclarations_v1.parquet",
-   "rows": 5304,
-   "bytes": 362779,
-   "sha256": "01ecc63a927ffd103a5920162adffc47c05597bc69eaeb01cc2ec1240f6f3ee2",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T19:05:32",
+   "rows": 5305,
+   "bytes": 362855,
+   "sha256": "c8736c53c6785c51b5eabcfa132007d9870b6f891c13077227db3b1bc2c55cb3",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T23:46:25",
    "source": "https://www.fema.gov/api/open/v1/FemaWebDisasterDeclarations.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/FemaWebDisasterDeclarations_v1_2027-01-01.parquet"
   },
   {
    "key": "FemaWebDisasterSummaries_v1",
@@ -99,14 +99,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/FemaWebDisasterSummaries_v1.parquet",
-   "rows": 4067,
-   "bytes": 239524,
-   "sha256": "085ba83c877db1bc5f8b1542baec46a4e7cc9d3436e941de274f9190807139d2",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T19:05:34",
+   "rows": 4068,
+   "bytes": 238432,
+   "sha256": "e83aead208b3cc9378483accb6b794953f90f4d57b1ac8ae94aee3ede0e6a416",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T23:46:26",
    "source": "https://www.fema.gov/api/open/v1/FemaWebDisasterSummaries.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/FemaWebDisasterSummaries_v1_2027-01-01.parquet"
   },
   {
    "key": "HmaSubapplications_v2",
@@ -115,13 +115,13 @@
    "note": "",
    "file": "latest/HmaSubapplications_v2.parquet",
    "rows": 63657,
-   "bytes": 5389661,
-   "sha256": "ac51acd340b1920ea1a726407a71919abc79c6591e6fa5d0d43328031493de6f",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T12:06:59",
+   "bytes": 5390213,
+   "sha256": "96df654390c626dfb816e558c3e720372d3b34dddf75e10745c57f6057e77816",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T12:05:54",
    "source": "https://www.fema.gov/api/open/v2/HmaSubapplications.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/HmaSubapplications_v2_2027-01-01.parquet"
   },
   {
    "key": "HmaSubapplicationsByNfipCrsCommunities_v1",
@@ -130,13 +130,13 @@
    "note": "",
    "file": "latest/HmaSubapplicationsByNfipCrsCommunities_v1.parquet",
    "rows": 369684,
-   "bytes": 12062147,
-   "sha256": "a89a2828b40e527ae166115a58873356ed9dd1569e34afabf7af8aeb599ae6cb",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T12:06:35",
+   "bytes": 12229812,
+   "sha256": "1dc0938d7835ee8a18ed748d08a0dedad26e4ea8318d5141fe2a844a709a55d3",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T12:05:40",
    "source": "https://www.fema.gov/api/open/v1/HmaSubapplicationsByNfipCrsCommunities.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/HmaSubapplicationsByNfipCrsCommunities_v1_2027-01-01.parquet"
   },
   {
    "key": "HmaSubapplicationsCongressionalDistricts_v1",
@@ -148,10 +148,10 @@
    "bytes": 79233,
    "sha256": "1074cd7993ac6a62f1784c46d1df1c1520783d41125ad4a925d6495a34ed6bd4",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T12:06:29",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T12:06:46",
    "source": "https://www.fema.gov/api/open/v1/HmaSubapplicationsCongressionalDistricts.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/HmaSubapplicationsCongressionalDistricts_v1_2026-12-25.parquet"
   },
   {
    "key": "HmaSubapplicationsFinancialTransactions_v1",
@@ -159,14 +159,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/HmaSubapplicationsFinancialTransactions_v1.parquet",
-   "rows": 146706,
-   "bytes": 4061621,
-   "sha256": "6c653cad73e36d230e18cfc3eca7e8fdcb79fb8a8c7f1bf40fad57c1d9872bdb",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T12:06:35",
+   "rows": 146797,
+   "bytes": 4066419,
+   "sha256": "5bffb1e48037ee733539f18bf1020b0523165e57880e56aa9661d962b04510b6",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T12:06:33",
    "source": "https://www.fema.gov/api/open/v1/HmaSubapplicationsFinancialTransactions.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/HmaSubapplicationsFinancialTransactions_v1_2027-01-01.parquet"
   },
   {
    "key": "HmaSubapplicationsProjectSiteInventories_v1",
@@ -175,13 +175,13 @@
    "note": "",
    "file": "latest/HmaSubapplicationsProjectSiteInventories_v1.parquet",
    "rows": 202362,
-   "bytes": 5424949,
-   "sha256": "5a5c64f7a060ee8aa69cef098df0e794847fa91ca3ef2339ea05970ae1052b0b",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T12:06:41",
+   "bytes": 5423018,
+   "sha256": "8db78deb13a543ade5ab335d965d28f21b347a95b21564d30b6746589912664d",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T12:05:46",
    "source": "https://www.fema.gov/api/open/v1/HmaSubapplicationsProjectSiteInventories.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/HmaSubapplicationsProjectSiteInventories_v1_2027-01-01.parquet"
   },
   {
    "key": "HazardMitigationGrantProgramDisasterSummaries_v3",
@@ -190,13 +190,13 @@
    "note": "",
    "file": "latest/HazardMitigationGrantProgramDisasterSummaries_v3.parquet",
    "rows": 2173,
-   "bytes": 357355,
-   "sha256": "247c570a9445241af61dd6caea32c0c6def1a9a92aedbe95e530b1e43408b9e2",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T12:06:14",
+   "bytes": 357443,
+   "sha256": "f11ffb6c06a560f5cea31ce61c41d1282721e47c1d50d4472940601ae179e364",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T12:05:27",
    "source": "https://www.fema.gov/api/open/v3/HazardMitigationGrantProgramDisasterSummaries.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/HazardMitigationGrantProgramDisasterSummaries_v3_2027-01-01.parquet"
   },
   {
    "key": "HazardMitigationPlanStatuses_v1",
@@ -208,10 +208,10 @@
    "bytes": 1544489,
    "sha256": "e128726df8f6f3789f78e03f9444479a3340c513d3e32b2f0923600ea85b95db",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-12-22T12:05:58",
    "source": "https://www.fema.gov/api/open/v1/HazardMitigationPlanStatuses.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/HazardMitigationPlanStatuses_v1_2026-12-25.parquet"
   },
   {
    "key": "HousingAssistanceOwners_v2",
@@ -219,14 +219,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/HousingAssistanceOwners_v2.parquet",
-   "rows": 161397,
-   "bytes": 7358167,
-   "sha256": "2fc1cb5436ab81e81ba3cf4a2996f7bf76622e5d3c7258675313b1ceea26bca0",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T08:23:03",
+   "rows": 161404,
+   "bytes": 7359045,
+   "sha256": "d13f97872f60021890af4e2dad24d043a575d27b5ec5f4da00e50116e39f444e",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T08:31:50",
    "source": "https://www.fema.gov/api/open/v2/HousingAssistanceOwners.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/HousingAssistanceOwners_v2_2027-01-01.parquet"
   },
   {
    "key": "HousingAssistanceRenters_v2",
@@ -234,14 +234,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/HousingAssistanceRenters_v2.parquet",
-   "rows": 148909,
-   "bytes": 5073594,
-   "sha256": "935547064adc07039bacaba36f15a993bad7d7d069f83e186fc72180770bcd73",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T08:23:03",
+   "rows": 148917,
+   "bytes": 5083099,
+   "sha256": "502417530956f94a9d348d9d92947cacf192780eccea954aef69b2bd60e5edfd",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T08:31:50",
    "source": "https://www.fema.gov/api/open/v2/HousingAssistanceRenters.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/HousingAssistanceRenters_v2_2027-01-01.parquet"
   },
   {
    "key": "IpawsArchivedAlerts_v1/2011",
@@ -256,7 +256,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T19:06:15",
    "source": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IpawsArchivedAlerts_v1/IpawsArchivedAlerts_v1_2011_2026-12-25.jsonl.zst"
   },
   {
    "key": "IpawsArchivedAlerts_v1/2012",
@@ -271,7 +271,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T19:06:15",
    "source": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IpawsArchivedAlerts_v1/IpawsArchivedAlerts_v1_2012_2026-12-25.jsonl.zst"
   },
   {
    "key": "IpawsArchivedAlerts_v1/2013",
@@ -286,7 +286,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T19:06:15",
    "source": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IpawsArchivedAlerts_v1/IpawsArchivedAlerts_v1_2013_2026-12-25.jsonl.zst"
   },
   {
    "key": "IpawsArchivedAlerts_v1/2014",
@@ -301,7 +301,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T19:06:15",
    "source": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IpawsArchivedAlerts_v1/IpawsArchivedAlerts_v1_2014_2026-12-25.jsonl.zst"
   },
   {
    "key": "IpawsArchivedAlerts_v1/2015",
@@ -316,7 +316,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T19:06:15",
    "source": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IpawsArchivedAlerts_v1/IpawsArchivedAlerts_v1_2015_2026-12-25.jsonl.zst"
   },
   {
    "key": "IpawsArchivedAlerts_v1/2016",
@@ -331,7 +331,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T19:06:15",
    "source": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IpawsArchivedAlerts_v1/IpawsArchivedAlerts_v1_2016_2026-12-25.jsonl.zst"
   },
   {
    "key": "IpawsArchivedAlerts_v1/2017",
@@ -346,7 +346,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T19:06:15",
    "source": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IpawsArchivedAlerts_v1/IpawsArchivedAlerts_v1_2017_2026-12-25.jsonl.zst"
   },
   {
    "key": "IndividualAssistanceAggregateData_v1",
@@ -354,14 +354,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/IndividualAssistanceAggregateData_v1.parquet",
-   "rows": 361049,
-   "bytes": 19291783,
-   "sha256": "fc2193e562760ce45a7ca2a3db024cc4cf2b1b36607a79a11a66f6cd932d92c6",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T08:23:03",
+   "rows": 361273,
+   "bytes": 19306991,
+   "sha256": "041a1b4e3a82a6cd21aec4abbd138cb57783d1a809777dcc76a6abe6caf1113f",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T08:31:50",
    "source": "https://www.fema.gov/api/open/v1/IndividualAssistanceAggregateData.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/IndividualAssistanceAggregateData_v1_2027-01-01.parquet"
   },
   {
    "key": "IndividualAssistanceHousingRegistrantsLargeDisasters_v1",
@@ -373,10 +373,10 @@
    "bytes": 208597781,
    "sha256": "77975710d243ed7886221d82633da14bdc76eb904e5666826c5b4530c4b70ca5",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2022-11-21T17:31:06",
    "source": "https://www.fema.gov/api/open/v1/IndividualAssistanceHousingRegistrantsLargeDisasters.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualAssistanceHousingRegistrantsLargeDisasters_v1_2026-12-25.parquet"
   },
   {
    "key": "IndividualAssistanceMultipleLossFloodProperties_v1",
@@ -384,14 +384,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/IndividualAssistanceMultipleLossFloodProperties_v1.parquet",
-   "rows": 1124437,
-   "bytes": 6584672,
-   "sha256": "9680904e870c540744bc6f994ed9ee5d62a066f22865f4127a1b8aacf2573505",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T12:12:36",
+   "rows": 1124698,
+   "bytes": 6580269,
+   "sha256": "b94f04c9816b9c4af4c52c48858b0a797c6043c54879ec713b3c3d2c0aff41b0",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T12:10:52",
    "source": "https://www.fema.gov/api/open/v1/IndividualAssistanceMultipleLossFloodProperties.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/IndividualAssistanceMultipleLossFloodProperties_v1_2027-01-01.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/AK",
@@ -406,7 +406,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_AK_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/AL",
@@ -421,7 +421,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_AL_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/AR",
@@ -436,7 +436,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_AR_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/AS",
@@ -451,7 +451,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_AS_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/AZ",
@@ -466,7 +466,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_AZ_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/CA",
@@ -481,7 +481,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_CA_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/CO",
@@ -496,7 +496,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_CO_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/CT",
@@ -511,7 +511,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_CT_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/DC",
@@ -526,7 +526,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_DC_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/DE",
@@ -541,7 +541,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_DE_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/FL",
@@ -556,7 +556,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_FL_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/FM",
@@ -571,7 +571,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_FM_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/GA",
@@ -586,7 +586,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_GA_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/GU",
@@ -601,7 +601,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_GU_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/HI",
@@ -616,7 +616,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_HI_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/IA",
@@ -631,7 +631,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_IA_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/ID",
@@ -646,7 +646,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_ID_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/IL",
@@ -661,7 +661,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_IL_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/IN",
@@ -676,7 +676,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_IN_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/KS",
@@ -691,7 +691,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_KS_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/KY",
@@ -706,7 +706,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_KY_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/LA",
@@ -721,7 +721,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_LA_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/MA",
@@ -736,7 +736,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_MA_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/MD",
@@ -751,7 +751,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_MD_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/ME",
@@ -766,7 +766,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_ME_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/MI",
@@ -781,7 +781,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_MI_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/MN",
@@ -796,7 +796,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_MN_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/MO",
@@ -811,7 +811,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_MO_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/MP",
@@ -826,7 +826,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_MP_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/MS",
@@ -841,7 +841,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_MS_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/MT",
@@ -856,7 +856,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_MT_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/NC",
@@ -871,7 +871,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_NC_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/ND",
@@ -886,7 +886,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_ND_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/NE",
@@ -901,7 +901,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_NE_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/NH",
@@ -916,7 +916,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_NH_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/NJ",
@@ -931,7 +931,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_NJ_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/NM",
@@ -946,7 +946,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_NM_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/NV",
@@ -961,7 +961,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_NV_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/NY",
@@ -976,7 +976,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_NY_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/OH",
@@ -991,7 +991,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_OH_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/OK",
@@ -1006,7 +1006,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_OK_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/OR",
@@ -1021,7 +1021,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_OR_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/PA",
@@ -1036,7 +1036,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_PA_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/PR",
@@ -1051,7 +1051,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_PR_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/RI",
@@ -1066,7 +1066,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_RI_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/SC",
@@ -1081,7 +1081,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_SC_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/SD",
@@ -1096,7 +1096,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_SD_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/TN",
@@ -1111,7 +1111,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_TN_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/TX",
@@ -1126,7 +1126,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_TX_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/UT",
@@ -1141,7 +1141,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_UT_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/VA",
@@ -1156,7 +1156,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_VA_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/VI",
@@ -1171,7 +1171,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_VI_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/VT",
@@ -1186,7 +1186,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_VT_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/WA",
@@ -1201,7 +1201,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_WA_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/WI",
@@ -1216,7 +1216,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_WI_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/WV",
@@ -1231,7 +1231,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_WV_2026-12-25.parquet"
   },
   {
    "key": "IndividualsAndHouseholdsProgramValidRegistrations_v2/WY",
@@ -1246,7 +1246,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-12-25T08:23:04",
    "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/IndividualsAndHouseholdsProgramValidRegistrations_v2/IndividualsAndHouseholdsProgramValidRegistrations_v2_WY_2026-12-25.parquet"
   },
   {
    "key": "MissionAssignments_v2",
@@ -1258,10 +1258,10 @@
    "bytes": 6701390,
    "sha256": "f6eb201a9d41df90cd20e4f56573e4c24152d84e1969ef99d2cdb0f71241bf84",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T19:06:08",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T23:47:07",
    "source": "https://www.fema.gov/api/open/v2/MissionAssignments.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/MissionAssignments_v2_2026-12-25.parquet"
   },
   {
    "key": "MissionAssignments_v3",
@@ -1269,14 +1269,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/MissionAssignments_v3.parquet",
-   "rows": 44504,
-   "bytes": 6769316,
-   "sha256": "f3a7e8dd4ad3c1126a9c53d43b35d76b23950a6c174ae6de4e1284aa53ed9f05",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T19:05:55",
+   "rows": 44519,
+   "bytes": 6769759,
+   "sha256": "fdff94f318c5f3fb84972e43847105d0593a4d20fc0de81e3003f100c444c4a5",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T23:46:56",
    "source": "https://www.fema.gov/api/open/v3/MissionAssignments.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/MissionAssignments_v3_2027-01-01.parquet"
   },
   {
    "key": "NfipCommunityStatusBook_v1",
@@ -1288,10 +1288,10 @@
    "bytes": 467864,
    "sha256": "12eb44b2a00081df51bed9c112bcced225c94d8cb69972bee461da75fb2a757e",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T18:33:18",
+   "checked": "2027-01-01",
+   "fema_refresh": "2027-01-01T00:50:16",
    "source": "https://www.fema.gov/api/open/v1/NfipCommunityStatusBook.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipCommunityStatusBook_v1_2026-12-25.parquet"
   },
   {
    "key": "NfipMultipleLossProperties_v1",
@@ -1303,10 +1303,10 @@
    "bytes": 6546076,
    "sha256": "9be07c3a11d9baf50da8af7c0959fd5152240a889d540b40119d4d021206d6f6",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-12-11T00:57:50",
    "source": "https://www.fema.gov/api/open/v1/NfipMultipleLossProperties.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipMultipleLossProperties_v1_2026-12-25.parquet"
   },
   {
    "key": "NfipClaims_v3",
@@ -1318,10 +1318,10 @@
    "bytes": 115048745,
    "sha256": "4fee613bde7b1dc44b31984fcc7c4162fc088768284f4b5b7a6373550eb604c9",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-11-16T19:24:11",
    "source": "https://www.fema.gov/api/open/v3/NfipClaims.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipClaims_v3_2026-12-25.parquet"
   },
   {
    "key": "NfipPolicies_v3/AK",
@@ -1336,7 +1336,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_AK_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/AL",
@@ -1351,7 +1351,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_AL_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/AR",
@@ -1366,7 +1366,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_AR_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/AS",
@@ -1381,7 +1381,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_AS_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/AZ",
@@ -1396,7 +1396,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_AZ_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/CA",
@@ -1411,7 +1411,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_CA_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/CO",
@@ -1426,7 +1426,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_CO_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/CT",
@@ -1441,7 +1441,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_CT_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/DC",
@@ -1456,7 +1456,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_DC_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/DE",
@@ -1471,7 +1471,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_DE_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/FL",
@@ -1486,7 +1486,7 @@
    "checked": "2026-12-25",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_FL_2026-12-25.parquet"
   },
   {
    "key": "NfipPolicies_v3/GA",
@@ -1501,7 +1501,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_GA_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/GU",
@@ -1516,7 +1516,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_GU_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/HI",
@@ -1531,7 +1531,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_HI_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/IA",
@@ -1546,7 +1546,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_IA_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/ID",
@@ -1561,7 +1561,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_ID_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/IL",
@@ -1576,7 +1576,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_IL_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/IN",
@@ -1591,7 +1591,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_IN_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/KS",
@@ -1606,7 +1606,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_KS_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/KY",
@@ -1621,7 +1621,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_KY_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/LA",
@@ -1636,7 +1636,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_LA_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/MA",
@@ -1651,7 +1651,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_MA_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/MD",
@@ -1666,7 +1666,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_MD_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/ME",
@@ -1681,7 +1681,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_ME_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/MI",
@@ -1696,7 +1696,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_MI_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/MN",
@@ -1711,7 +1711,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_MN_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/MO",
@@ -1726,7 +1726,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_MO_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/MP",
@@ -1741,7 +1741,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_MP_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/MS",
@@ -1756,7 +1756,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_MS_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/MT",
@@ -1771,7 +1771,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_MT_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/NC",
@@ -1786,7 +1786,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_NC_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/ND",
@@ -1801,7 +1801,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_ND_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/NE",
@@ -1816,7 +1816,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_NE_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/NH",
@@ -1831,7 +1831,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_NH_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/NJ",
@@ -1846,7 +1846,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_NJ_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/NM",
@@ -1861,7 +1861,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_NM_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/NV",
@@ -1876,7 +1876,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_NV_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/NY",
@@ -1891,7 +1891,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_NY_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/NONE",
@@ -1906,7 +1906,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_NONE_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/OH",
@@ -1921,7 +1921,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_OH_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/OK",
@@ -1936,7 +1936,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_OK_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/OR",
@@ -1951,7 +1951,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_OR_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/PA",
@@ -1966,7 +1966,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_PA_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/PR",
@@ -1981,7 +1981,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_PR_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/RI",
@@ -1996,7 +1996,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_RI_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/SC",
@@ -2011,7 +2011,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_SC_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/SD",
@@ -2026,7 +2026,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_SD_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/TN",
@@ -2041,7 +2041,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_TN_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/TX",
@@ -2056,7 +2056,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_TX_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/UN",
@@ -2071,7 +2071,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_UN_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/UT",
@@ -2086,7 +2086,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_UT_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/VA",
@@ -2101,7 +2101,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_VA_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/VI",
@@ -2116,7 +2116,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_VI_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/VT",
@@ -2131,7 +2131,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_VT_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/WA",
@@ -2146,7 +2146,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_WA_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/WI",
@@ -2161,7 +2161,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_WI_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/WV",
@@ -2176,7 +2176,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_WV_2026-12-26.parquet"
   },
   {
    "key": "NfipPolicies_v3/WY",
@@ -2191,7 +2191,7 @@
    "checked": "2026-12-26",
    "fema_refresh": "2026-11-15T19:43:49",
    "source": "https://www.fema.gov/api/open/v3/NfipPolicies",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipPolicies_v3/NfipPolicies_v3_WY_2026-12-26.parquet"
   },
   {
    "key": "NfipResidentialPenetrationRates_v1",
@@ -2203,10 +2203,10 @@
    "bytes": 109619,
    "sha256": "877d132a4fa8ebe274a5005fcb63cf2d9793a0dadd7f1e6e6c0e8dc358b5a8ed",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-12-02T16:48:05",
    "source": "https://www.fema.gov/api/open/v1/NfipResidentialPenetrationRates.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NfipResidentialPenetrationRates_v1_2026-12-25.parquet"
   },
   {
    "key": "NationalRiskIndex/NRI_Table_CensusTracts",
@@ -2218,10 +2218,10 @@
    "bytes": 634546861,
    "sha256": "a08d51731a33eaea9700a477d4b2bc7594feb64f6ce80edee63a869477efe4d2",
    "captured": "2026-12-25 20:04 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "\"419ee713babef71f0a216d5df09ba0e0:1766095435.877376\"",
    "source": "https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_CensusTracts.zip",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NationalRiskIndex/NRI_Table_CensusTracts_2026-12-25.zip"
   },
   {
    "key": "NationalRiskIndex/NRI_Table_Counties",
@@ -2233,10 +2233,10 @@
    "bytes": 24966535,
    "sha256": "b99dae90a317b16630d7f9b1faa4a2784d5ca458761c1d3ab9646f046df9d072",
    "captured": "2026-12-25 20:04 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "\"587c5774b50eb880ea93e13f60aec8e9:1766095516.282257\"",
    "source": "https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_Counties.zip",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NationalRiskIndex/NRI_Table_Counties_2026-12-25.zip"
   },
   {
    "key": "NationalRiskIndex/NRI_Table_States",
@@ -2248,10 +2248,10 @@
    "bytes": 653019,
    "sha256": "f8c324e1abf9b246127006228cde16e40417cce5973958b6213c4df77309d997",
    "captured": "2026-12-25 20:04 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "\"a84917a21833b8092f386ae3c2814b67:1766095318.995623\"",
    "source": "https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_States.zip",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NationalRiskIndex/NRI_Table_States_2026-12-25.zip"
   },
   {
    "key": "NationalRiskIndex/NRI_Table_Tribal_Counties",
@@ -2263,10 +2263,10 @@
    "bytes": 10356429,
    "sha256": "1b0313c783705cd20916e9f18dec12d82315baa8ffa775a7536b5a9422ce9c8a",
    "captured": "2026-12-25 20:04 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "\"8f911229501fd9bf2f353ccc7fcafd74:1766095393.463673\"",
    "source": "https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_Tribal_Counties.zip",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NationalRiskIndex/NRI_Table_Tribal_Counties_2026-12-25.zip"
   },
   {
    "key": "NonDisasterAssistanceFirefighterGrants_v1",
@@ -2278,10 +2278,10 @@
    "bytes": 2430160,
    "sha256": "3ae250e77a72a680275db45d769e871027bbf6b9a521d8c43e5ff86390c061f3",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-06-04T18:40:21",
    "source": "https://www.fema.gov/api/open/v1/NonDisasterAssistanceFirefighterGrants.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/NonDisasterAssistanceFirefighterGrants_v1_2026-12-25.parquet"
   },
   {
    "key": "DataSetFields_v1",
@@ -2293,10 +2293,10 @@
    "bytes": 119115,
    "sha256": "be4fc12d641e496ac983be1d0a60c9936b076dc7edac5cabf226220dd96f455a",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-12-14T17:21:46",
    "source": "https://www.fema.gov/api/open/v1/DataSetFields.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/DataSetFields_v1_2026-12-25.parquet"
   },
   {
    "key": "DataSets_v1",
@@ -2308,10 +2308,10 @@
    "bytes": 38470,
    "sha256": "bf85c97c9787e2be7232f27cc16b1369384e75c742018a7b30e32bf59c5c788c",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-12-14T17:21:46",
    "source": "https://www.fema.gov/api/open/v1/DataSets.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/DataSets_v1_2026-12-25.parquet"
   },
   {
    "key": "DataSetCodes_v1",
@@ -2323,10 +2323,10 @@
    "bytes": 61175,
    "sha256": "43fe9afad249294aec2c157e9f8e26fdd6ad0ce8afa2f8acb54e78bd2246f6a2",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-12-14T17:21:46",
    "source": "https://www.fema.gov/api/open/v1/DataSetCodes.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/DataSetCodes_v1_2026-12-25.parquet"
   },
   {
    "key": "PublicAssistanceApplicants_v1",
@@ -2334,14 +2334,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/PublicAssistanceApplicants_v1.parquet",
-   "rows": 200018,
-   "bytes": 14595344,
-   "sha256": "074a0509e9f2428c049d388d8a38a221f7faec4acd48e8c3867200eb22cf74e4",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T15:06:21",
+   "rows": 200019,
+   "bytes": 14599541,
+   "sha256": "1b1ca3da22ef3ecac803d4ac5843e5f04b14967068ff2df7004b04dedebbb7a1",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T15:09:20",
    "source": "https://www.fema.gov/api/open/v1/PublicAssistanceApplicants.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/PublicAssistanceApplicants_v1_2027-01-01.parquet"
   },
   {
    "key": "PublicAssistanceApplicantsProgramDeliveries_v1",
@@ -2349,14 +2349,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/PublicAssistanceApplicantsProgramDeliveries_v1.parquet",
-   "rows": 259112,
-   "bytes": 19972888,
-   "sha256": "f3e818e7660a19ab37c5f18d4c676fadbe48f786217d2fa580667ba7090148d2",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T15:07:00",
+   "rows": 259184,
+   "bytes": 19974581,
+   "sha256": "7286855c6f972d6f5f609d24f52ae9804c9d029ce89dd333f93642f22b4bd7ef",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T15:09:29",
    "source": "https://www.fema.gov/api/open/v1/PublicAssistanceApplicantsProgramDeliveries.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/PublicAssistanceApplicantsProgramDeliveries_v1_2027-01-01.parquet"
   },
   {
    "key": "PublicAssistanceFundedProjectsSummaries_v1",
@@ -2364,14 +2364,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/PublicAssistanceFundedProjectsSummaries_v1.parquet",
-   "rows": 197300,
-   "bytes": 10555821,
-   "sha256": "d74935b43c4d76a49008938811438f6866d1db30d12b4f72d3428213690b04eb",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T15:06:46",
+   "rows": 197301,
+   "bytes": 10557626,
+   "sha256": "1855ade948cd90cb092c0f49652acd249499f71e0db754e220f0fc07cb62c366",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T15:10:57",
    "source": "https://www.fema.gov/api/open/v1/PublicAssistanceFundedProjectsSummaries.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/PublicAssistanceFundedProjectsSummaries_v1_2027-01-01.parquet"
   },
   {
    "key": "PublicAssistanceFundedProjectsDetails_v2",
@@ -2379,14 +2379,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/PublicAssistanceFundedProjectsDetails_v2.parquet",
-   "rows": 852787,
-   "bytes": 63571354,
-   "sha256": "80356c81e8f73779609dcc889d99b4609483f9fa5e368de1a53c217e37439a56",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T15:08:49",
+   "rows": 852795,
+   "bytes": 63580524,
+   "sha256": "207a69d0b921e8eebc48b80bb9ffed887b603b1523476c8fee48e3aa51f397bc",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T15:11:23",
    "source": "https://www.fema.gov/api/open/v2/PublicAssistanceFundedProjectsDetails.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/PublicAssistanceFundedProjectsDetails_v2_2027-01-01.parquet"
   },
   {
    "key": "PublicAssistanceGrantAwardActivities_v2",
@@ -2394,14 +2394,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/PublicAssistanceGrantAwardActivities_v2.parquet",
-   "rows": 1231099,
-   "bytes": 64494847,
-   "sha256": "12e394bddcfcec3f307ab1025d50c1ca4873785af90b75a0fcb046ef27decad3",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T15:09:11",
+   "rows": 1231115,
+   "bytes": 65838153,
+   "sha256": "f93224b69ec5096ba796036262d0bd92b1e7c0407ed49d4d3deabdb05bc86f73",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T15:12:54",
    "source": "https://www.fema.gov/api/open/v2/PublicAssistanceGrantAwardActivities.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/PublicAssistanceGrantAwardActivities_v2_2027-01-01.parquet"
   },
   {
    "key": "PublicAssistanceSecondAppealsTracker_v1",
@@ -2413,10 +2413,10 @@
    "bytes": 51467,
    "sha256": "11a229101ee0d2e30607fd4917662424db596b86ab20e32b66b767d6a2abf508",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "fema_refresh": "2026-12-08T17:00:28",
    "source": "https://www.fema.gov/api/open/v1/PublicAssistanceSecondAppealsTracker.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/PublicAssistanceSecondAppealsTracker_v1_2026-12-25.parquet"
   },
   {
    "key": "RegistrationIntakeIndividualsHouseholdPrograms_v2",
@@ -2424,14 +2424,14 @@
    "state": "ok",
    "note": "",
    "file": "latest/RegistrationIntakeIndividualsHouseholdPrograms_v2.parquet",
-   "rows": 226630,
-   "bytes": 8562938,
-   "sha256": "32fc69e6e395c6dbf58f6f337e9540d1a019da31e83d75b18a77ef0a05e5d8dd",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T08:23:03",
+   "rows": 226636,
+   "bytes": 8553726,
+   "sha256": "4857f8efc9b8606b0855d22c55f696e3ec6eaf01cd61165cdfeeec46a63d7491",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2026-12-31T08:31:50",
    "source": "https://www.fema.gov/api/open/v2/RegistrationIntakeIndividualsHouseholdPrograms.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/RegistrationIntakeIndividualsHouseholdPrograms_v2_2027-01-01.parquet"
   },
   {
    "key": "TrainingClassSchedule_v1",
@@ -2440,13 +2440,13 @@
    "note": "",
    "file": "latest/TrainingClassSchedule_v1.parquet",
    "rows": 1761,
-   "bytes": 73631,
-   "sha256": "ac4671a692eb9e8fa18ac01694a923079c356d0fc6f6d2620988e54a8362b691",
-   "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T18:31:53",
+   "bytes": 73596,
+   "sha256": "4f03cd6267a7a5272b30d6f9d6f2aa1dcf42405ae2d5439f963e0f224780bfa3",
+   "captured": "2027-01-01 01:31 UTC",
+   "checked": "2027-01-01",
+   "fema_refresh": "2027-01-01T00:31:21",
    "source": "https://www.fema.gov/api/open/v1/TrainingClassSchedule.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2027-01/TrainingClassSchedule_v1_2027-01-01.parquet"
   },
   {
    "key": "TrainingCourseCatalog_v1",
@@ -2458,10 +2458,10 @@
    "bytes": 303748,
    "sha256": "dd6bdd8d5ed4068828befe769ab697226fcbaa0bb45070598143514ec1725214",
    "captured": "2026-12-25 19:07 UTC",
-   "checked": "2026-12-25",
-   "fema_refresh": "2026-12-25T18:32:06",
+   "checked": "2027-01-01",
+   "fema_refresh": "2027-01-01T00:32:05",
    "source": "https://www.fema.gov/api/open/v1/TrainingCourseCatalog.parquet",
-   "archive": ""
+   "archive": "https://archive.org/download/disasterdata-openfema-2026-12/TrainingCourseCatalog_v1_2026-12-25.parquet"
   }
  ]
 }
