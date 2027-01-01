@@ -22,7 +22,8 @@ Four rules shape everything below.
   python mirror.py collect ipaws        the IPAWS alert archive, year by year
   python mirror.py collect households   household registrations, state by state
   python mirror.py collect policies-1   flood policies, in three groups of states
-  python mirror.py report               STATUS.md, CHANGES.md, manifest.json, alert.md
+  python mirror.py report               STATUS.md, CHANGES.md, manifest.json, and any
+                                        alerts: alert.md, archive-alert.md
 
 Copyright (c) 2026 DisasterData.IO. All rights reserved. FEMA's records are
 public and are not claimed here.
@@ -235,10 +236,44 @@ def save_status(record):
 # ---------------------------------------------------------- Internet Archive
 
 archive_is_down = False
+archive_error = ""      # what the Archive said about the last upload it did not take
+
+
+def archive_keys():
+    """Both keys, without the spaces or line breaks a paste can bring along."""
+    return [os.environ.get(n, "").strip() for n in ("IA_ACCESS_KEY", "IA_SECRET_KEY")]
 
 
 def archive_ready():
-    return bool(os.environ.get("IA_ACCESS_KEY") and os.environ.get("IA_SECRET_KEY")) and not PRACTICE
+    return all(archive_keys()) and not PRACTICE
+
+
+def without_keys(text):
+    for key in archive_keys():
+        text = text.replace(key, "***") if key else text
+    return text
+
+
+@functools.lru_cache(None)
+def archive_refusal():
+    """Why the Internet Archive will not accept our keys, or "" if it does.
+
+    Nothing is uploaded to find out. If the Archive can't be asked, the answer is
+    "", and an upload will say what is wrong.
+    """
+    if not all(archive_keys()):
+        return ""
+    try:
+        answer = requests.get("https://s3.us.archive.org/", params={"check_auth": 1}, timeout=60,
+                              headers={"Authorization": "LOW {}:{}".format(*archive_keys())}).json()
+    except (requests.RequestException, ValueError):
+        return ""
+    if answer.get("authorized") is not False:
+        return ""
+    reason = without_keys(str(answer.get("error") or "It gave no reason."))
+    say(f"::warning::The Internet Archive does not accept IA_ACCESS_KEY and IA_SECRET_KEY: {reason} "
+        "No dated copies can be made until both are saved again (step 2.3 in README.md).")
+    return reason
 
 
 def archive_item(day):
@@ -255,7 +290,7 @@ def dated_name(key, extension, day, tag=""):
 
 def archive_upload(path, item, name, tries):
     """True once the Internet Archive has confirmed the file, fingerprint and all."""
-    global archive_is_down
+    global archive_is_down, archive_error
     import internetarchive
     month = dt.date.fromisoformat(item[-7:] + "-01")
     about = {
@@ -266,15 +301,15 @@ def archive_upload(path, item, name, tries):
         "description": ("Datasets published by FEMA, copied by DisasterData.IO. The date in each file name is the day "
                         "it was copied. This is an unofficial copy. " + NOTICE + " " + PRIVACY),
     }
-    session = internetarchive.get_session(
-        config={"s3": {"access": os.environ["IA_ACCESS_KEY"], "secret": os.environ["IA_SECRET_KEY"]}})
+    session = internetarchive.get_session(config={"s3": dict(zip(("access", "secret"), archive_keys()))})
     try:
         # When the Archive is busy it answers "slow down". Wait a minute and ask again.
         session.get_item(item).upload_file(path, key=name, metadata=about, queue_derive=False, verify=True,
                                            retries=tries, retries_sleep=60, request_kwargs={"timeout": 900})
         return True
     except Exception as e:    # the library raises many kinds, and all of them mean "try again later"
-        say(f"    the Internet Archive did not take {name}: {str(e)[:160]}")
+        archive_error = without_keys(" ".join(str(e).split()))[:600]
+        say(f"    the Internet Archive did not take {name}: {archive_error}")
         archive_is_down = True    # do not wait again for every file. The report job tries them once more
         return False
 
@@ -288,7 +323,7 @@ def archive(path, key, extension, tag="", keep=False):
     item, name = archive_item(TODAY), dated_name(key, extension, TODAY, tag)
     if PRACTICE:
         say(f"    practice run: would archive {name}")
-    elif archive_ready() and not archive_is_down and archive_upload(path, item, name, tries=15):
+    elif archive_ready() and not archive_is_down and not archive_refusal() and archive_upload(path, item, name, tries=15):
         return f"https://archive.org/download/{item}/{name}"
     elif archive_ready() and keep and room_for(os.path.getsize(path), name):
         put(path, f"waiting/{item}/{name}")
@@ -314,16 +349,20 @@ def park(record):
 
 def catch_up_archive():
     """Archive what is parked, then anything whose newest copy has no dated copy yet."""
-    if not archive_ready():
+    if not archive_ready() or archive_refusal():
         return
     path = os.path.join(WORK, "catch-up")
     for name in sorted(n for n in stored() if n.startswith("waiting/")):
+        if time.time() > STOP_AT:
+            return
         _, item, remote = name.split("/", 2)
         if not archive_upload(fetch(name, path), item, remote, tries=30):
             return
         r2().delete_object(Bucket=bucket(), Key=name)
         del stored()[name]
     for record in every_status():
+        if time.time() > STOP_AT:
+            return say("    Out of time. The next run carries on with the dated copies.")
         if record.get("captured") and not record.get("archive") and record["file"] in stored():
             extension = record["file"][len("latest/" + record["key"]):]
             item, name = archive_item(record["captured"]), dated_name(record["key"], extension, record["captured"])
@@ -855,6 +894,46 @@ def change_line(dataset, group):
     return line + "."
 
 
+ARCHIVE_TOLD = "archive-alert.txt"    # in R2: the month the last alert about the Archive was raised
+
+
+def archive_alert(copied, first_try):
+    """Write archive-alert.md when files have no dated copy and the Archive is why.
+
+    Once a month while it lasts. Keys it refuses are reported at once. Anything else may
+    only mean it is busy, so that waits for the second try, like a FEMA source does.
+    """
+    missing = [r for r in copied if not r.get("archive")]
+    reason = archive_refusal() if archive_ready() else ""
+    if not missing or not (reason or archive_error):
+        if ARCHIVE_TOLD in stored() and not missing:
+            r2().delete_object(Bucket=bucket(), Key=ARCHIVE_TOLD)
+            del stored()[ARCHIVE_TOLD]
+        return
+    if not reason and first_try:
+        return
+    month = str(TODAY)[:7]
+    if ARCHIVE_TOLD in stored() and r2().get_object(Bucket=bucket(), Key=ARCHIVE_TOLD)["Body"].read().decode().strip() == month:
+        return
+    lines = [f"{len(missing):,} of {len(copied):,} files have no dated copy at the Internet Archive. "
+             "The newest copies in Cloudflare are not affected.", ""]
+    if reason:
+        lines += ["The Archive does not accept our keys. It said:", "", f"> {reason}", "", "To fix it:", "",
+                  "1. Sign in to archive.org with the account made for this, and open https://archive.org/account/s3.php.",
+                  "2. Copy both keys. They only work as a pair.",
+                  "3. In this repository, go to **Settings > Secrets and variables > Actions** and save them again as "
+                  "`IA_ACCESS_KEY` and `IA_SECRET_KEY`.",
+                  "4. Go to **Actions > Mirror FEMA Data > Run workflow** and choose **Internet Archive only**. "
+                  "It uploads everything that was missed."]
+    else:
+        lines += ["Its answer to the last upload was:", "", f"> {archive_error}", "",
+                  "Every run tries again, so this often clears by itself. To try now, go to "
+                  "**Actions > Mirror FEMA Data > Run workflow** and choose **Internet Archive only**."]
+    with open("archive-alert.md", "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    put_text(month, ARCHIVE_TOLD)
+
+
 def report():
     catch_up_archive()
     # A file deleted from the bucket by hand was withdrawn on purpose, so leave it off the page.
@@ -874,6 +953,10 @@ def report():
             short.append(f"- **{e['title']}**: not copied yet.")
         elif group and in_parts(f"{e['name']}_v{e['version']}", group) and have < 0.999 * (e.get("recordCount") or 0):
             short.append(f"- **{e['title']}**: {have:,} of FEMA's {e['recordCount']:,} rows are copied so far.")
+
+    undated = sum(not r.get("archive") for r in copied)
+    if undated and archive_ready():
+        short.append(f"- **Dated copies**: {undated:,} of {len(copied):,} files have none at the Internet Archive yet.")
 
     write_status(copied, groups, problem_lines(problems) + short)
     write_manifest(copied)
@@ -896,6 +979,7 @@ def report():
     for r in fresh:
         r["alerted"] = True
         save_status(r)
+    archive_alert(copied, first_try)
     say(f"{len(copied)} files, {len(changed)} changed, {len(problems)} need a look, {len(alerts)} in this alert")
 
 
@@ -971,6 +1055,7 @@ def main(args):
     else:
         sys.exit(__doc__)
     r2()
+    archive_refusal()    # say so at the top of the log, and in a practice run too
     try:
         work()
     except Stop as e:

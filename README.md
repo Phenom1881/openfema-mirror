@@ -39,7 +39,9 @@ The Archive shows the uploader's email address on every item, so do not use a pe
 2. Sign up at [archive.org](https://archive.org/account/signup) with that address.
 3. Copy the two keys from [archive.org/account/s3.php](https://archive.org/account/s3.php).
 
-This part can wait. Until the keys are added, the mirror runs without dated copies, then catches up.
+The two keys only work as a pair, so copy both at the same time.
+
+This part can wait. Until the keys are added, the mirror runs without dated copies, then catches up. To catch up right away, go to **Actions > Mirror FEMA Data > Run workflow** and choose **Internet Archive only**.
 
 ### 3. Secrets at GitHub
 
@@ -73,6 +75,8 @@ An alert arrives as an issue in this repository. GitHub emails it to everyone wh
 | **gone** | FEMA stopped listing the dataset, or its address answers "not found". | Nothing. The copy here is now the one to use. |
 | **unread** | FEMA could not be read on either try. | Usually nothing. It tries again next month, or run the workflow to try now. |
 | **records removed** | Records left Declaration Denials or Disaster Declarations Summaries, the two lists DisasterData.IO is built on. | Read the names in the alert. A missing denial usually means an appeal (see below). A missing declaration is unusual and worth a closer look. |
+
+**The Internet Archive is not taking files.** This alert has its own title. It means some files have no dated copy, and it gives the Archive's reason. If the reason is the keys, the alert lists the steps to fix them. It comes at most once a month until every file has a dated copy. The newest copies in Cloudflare are not affected.
 
 **Missing denials.** FEMA takes a denial off its list while the appeal is open. If the appeal fails, the denial comes back with a new decision date. If it succeeds, the denial never returns. Of the 14 denials that left the list between March and December 2026, 11 came back, two were later declared, and one was still under appeal. So check for an appeal before calling a missing denial a deletion.
 
